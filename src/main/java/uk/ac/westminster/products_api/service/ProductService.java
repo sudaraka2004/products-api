@@ -1,6 +1,8 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.service;
 
 import org.springframework.stereotype.Service;
+import uk.ac.westminster.products_api.exception.ProductNotFound;
+import uk.ac.westminster.products_api.model.Product;
 import uk.ac.westminster.products_api.repository.ProductRepository;
 
 import java.util.ArrayList;
@@ -22,8 +24,8 @@ public class ProductService {
         return repository.addProduct(product);
     }
 
-    public Optional<Product> getProductById(Long id) {
-        return repository.getProductById(id);
+    public Product getProductById(Long id) {
+        return repository.getProductById(id).orElseThrow(()->new ProductNotFound(id));
 
     }
 

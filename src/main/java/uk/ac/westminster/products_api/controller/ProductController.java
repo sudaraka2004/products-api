@@ -1,6 +1,9 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.controller;
 
 import org.springframework.web.bind.annotation.*;
+import uk.ac.westminster.products_api.model.DigitalProduct;
+import uk.ac.westminster.products_api.model.Product;
+import uk.ac.westminster.products_api.service.ProductService;
 
 import java.util.List;
 
@@ -20,7 +23,7 @@ public class ProductController {
 
     @GetMapping("/products/{id}")
     public Product getProductById(@PathVariable Long id) {
-        return productService.getProductById(id).orElseThrow(null);
+        return productService.getProductById(id);
     }
 
     @PostMapping("/products")

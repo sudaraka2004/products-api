@@ -1,4 +1,4 @@
-package uk.ac.westminster.products_api;
+package uk.ac.westminster.products_api.model;
 
 // A PhysicalProduct IS-A Product because it is still something the shop sells,
 // with an id, a name and a price, and it just also has to be shipped.

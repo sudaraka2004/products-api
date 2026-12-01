@@ -1,6 +1,6 @@
 package uk.ac.westminster.products_api.repository;
 
-import uk.ac.westminster.products_api.Product;
+import uk.ac.westminster.products_api.model.Product;
 
 import java.util.List;
 import java.util.Optional;

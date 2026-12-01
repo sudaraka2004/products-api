@@ -1,9 +1,9 @@
 package uk.ac.westminster.products_api.repository;
 
 import org.springframework.stereotype.Repository;
-import uk.ac.westminster.products_api.DigitalProduct;
-import uk.ac.westminster.products_api.PhysicalProduct;
-import uk.ac.westminster.products_api.Product;
+import uk.ac.westminster.products_api.model.DigitalProduct;
+import uk.ac.westminster.products_api.model.PhysicalProduct;
+import uk.ac.westminster.products_api.model.Product;
 
 import java.util.*;
 
